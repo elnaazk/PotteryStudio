@@ -1,0 +1,46 @@
+:root {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+.app.theme--light {
+  --color-bg: #f5f5f7;
+  --color-surface: #ffffff;
+  --color-surface-soft: #f3f4f6;
+  --color-accent: #0ea5e9;
+  --color-accent-soft: #e0f2fe;
+  --color-text-main: #0f172a;
+  --color-text-subtle: #4b5563;
+  --color-border-subtle: #e5e7eb;
+  --color-nav-bg: #020617;
+  --color-nav-text: #f9fafb;
+  --color-nav-active: #fbbf24;
+  --color-chip-bg: #e0f2fe;
+  --color-chip-text: #075985;
+  --color-error: #b91c1c;
+  --shadow-soft: 0 22px 44px rgba(15, 23, 42, 0.16);
+}
+
+.app.theme--dark {
+  --color-bg: #020617;
+  --color-surface: #020617;
+  --color-surface-soft: #0b1120;
+  --color-accent: #22d3ee;
+  --color-accent-soft: #0f172a;
+  --color-text-main: #e5e7eb;
+  --color-text-subtle: #9ca3af;
+  --color-border-subtle: #1f2937;
+  --color-nav-bg: #020617;
+  --color-nav-text: #e5e7eb;
+  --color-nav-active: #facc15;
+  --color-chip-bg: #0f172a;
+  --color-chip-text: #e5e7eb;
+  --color-error: #fecaca;
+  --shadow-soft: 0 22px 44px rgba(15, 23, 42, 0.8);
+}

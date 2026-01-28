@@ -1,0 +1,11 @@
+# Image licenses for final project - Elnaz Clay Studio
+
+hero-workspace.jpeg  - Photo by Elnaz Kazemi, used with permission of the owner.
+about-me.jpeg        - Photo by Elnaz Kazemi, used with permission of the owner.
+wheel-1.jpeg         - Photo by Elnaz Kazemi, used with permission of the owner.
+wheel-2.jpeg         - Photo by Elnaz Kazemi, used with permission of the owner.
+handbuilt-1.jpeg     - Photo by Elnaz Kazemi, used with permission of the owner.
+handbuilt-2.jpeg     - Photo by Elnaz Kazemi, used with permission of the owner.
+persian-1.jpeg       - Photo by Elnaz Kazemi, used with permission of the owner.
+persian-2.jpeg       - Photo by Elnaz Kazemi, used with permission of the owner.
+hero-home.jpeg       - Photo by Elnaz Kazemi, used with permission of the owner.
